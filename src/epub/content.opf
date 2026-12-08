@@ -38,27 +38,27 @@
 		<meta property="file-as" refines="#fulltitle">Middlemarch: A Study of Provincial Life</meta>
 		<meta property="title-type" refines="#fulltitle">expanded</meta>
 		<dc:subject id="subject-1">Didactic fiction</dc:subject>
-		<dc:subject id="subject-2">City and town life--Fiction</dc:subject>
-		<dc:subject id="subject-3">England--Fiction</dc:subject>
-		<dc:subject id="subject-4">Young women--Fiction</dc:subject>
-		<dc:subject id="subject-5">Love stories</dc:subject>
-		<dc:subject id="subject-6">Domestic fiction</dc:subject>
-		<dc:subject id="subject-7">Married people--Fiction</dc:subject>
-		<dc:subject id="subject-8">Bildungsromans</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">sh85037714</meta>
+		<dc:subject id="subject-2">City and town life--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">sh2008100115</meta>
+		<dc:subject id="subject-3">England--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-3">LCSH</meta>
 		<meta property="term" refines="#subject-3">Unknown</meta>
+		<dc:subject id="subject-4">Young women--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-4">LCSH</meta>
 		<meta property="term" refines="#subject-4">sh2008114026</meta>
+		<dc:subject id="subject-5">Love stories</dc:subject>
 		<meta property="authority" refines="#subject-5">LCSH</meta>
 		<meta property="term" refines="#subject-5">Unknown</meta>
+		<dc:subject id="subject-6">Domestic fiction</dc:subject>
 		<meta property="authority" refines="#subject-6">LCSH</meta>
 		<meta property="term" refines="#subject-6">sh86004353</meta>
+		<dc:subject id="subject-7">Married people--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-7">LCSH</meta>
 		<meta property="term" refines="#subject-7">sh2008107177</meta>
+		<dc:subject id="subject-8">Bildungsromans</dc:subject>
 		<meta property="authority" refines="#subject-8">LCSH</meta>
 		<meta property="term" refines="#subject-8">sh2003003087</meta>
 		<meta property="schema:genre">Fiction</meta>
